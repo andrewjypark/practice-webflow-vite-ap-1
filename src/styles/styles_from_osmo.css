@@ -11,3 +11,8 @@ body:has([data-cursor]:hover) .cursor {
     display: none;
   }
 }
+
+/* Hiding the Loading Container only in Webflow */
+:is(.wf-design-mode, .w-editor) .loading-container {
+  display: none;
+}
